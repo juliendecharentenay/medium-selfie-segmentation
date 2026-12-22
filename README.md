@@ -1,3 +1,5 @@
+*Archived on 22nd December 2026*
+
 # medium-selfie-segmentation
 Public repository associated with the medium.com post [https://julien-decharentenay.medium.com/experimenting-with-selfie-segmentation-teams-background-effect-d0810039b4c](https://julien-decharentenay.medium.com/experimenting-with-selfie-segmentation-teams-background-effect-d0810039b4c).
 
